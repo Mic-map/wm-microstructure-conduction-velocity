@@ -2,7 +2,7 @@
 
 Code for:
 
-> Asadi S., et al. (2026). **Non-invasive prediction of conduction velocities in the human brain from MRI-derived microstructure features at 7 Tesla.** *Imaging Neuroscience*.
+> Asadi S., Spencer A., Alemán-Gómez Y., Jedynak M., Canales-Rodríguez E.J., Pavan T., Mullier E., de Wouters L., Rigoni I., Lajous H., Chan C.H.M., Cionca A., Van De Ville D., Vulliémoz S., David O., Hagmann P., Jelescu I. (2026). **Non-invasive prediction of conduction velocities in the human brain from MRI-derived microstructure features at 7 Tesla.** *Imaging Neuroscience*. https://doi.org/10.1162/IMAG.a.1479
 
 If you use this code, please cite this paper.
 
